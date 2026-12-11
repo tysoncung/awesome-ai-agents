@@ -33,6 +33,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful multi-actor applications with LLMs using graph-based workflows.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
+- [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
 
 ### Autonomous Agents
 - [Devin](https://www.cognition.ai/devin) - Cognition's autonomous AI software engineer, now generally available.
