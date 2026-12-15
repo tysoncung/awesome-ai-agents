@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 16:** MiniMax Code, Cloudflare Security Audit Skill, Hindsight, and Bifrost
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
 - **MCP (Model Context Protocol)** - Emerging standard for tool integration
@@ -45,6 +46,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - AI-powered task management system using OpenAI and vector databases.
 - [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build, AI asks clarifying questions, then builds it.
 - [MetaGPT](https://github.com/geekan/MetaGPT) - Multi-agent framework that assigns different roles to GPTs to form collaborative software entities.
+- [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - MiniMax's open-source agentic coding harness with a terminal TUI, headless CI runner, TypeScript/Python SDKs, and an ACP editor server.
 - [Goose](https://github.com/block/goose) - Block/Square's open-source AI agent with extensible toolkit system.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce where a Commander plans goals and coordinates specialist agents through one conversation.
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
@@ -94,6 +96,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ### Tool Integration
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
+- [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
@@ -110,9 +113,10 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Milvus](https://github.com/milvus-io/milvus) - Cloud-native vector database.
 
 ### Memory Systems
+- [Hindsight](https://github.com/hindsightai/hindsight) - Agent memory that learns (not just remembers) via temporal, semantic, and entity-graph recall, with 60+ framework integrations.
+- [LangMem](https://github.com/langchain-ai/langmem) - Memory management for LangChain agents.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI agents.
 - [Zep](https://github.com/getzep/zep) - Long-term memory for AI assistants.
-- [LangMem](https://github.com/langchain-ai/langmem) - Memory management for LangChain agents.
 
 ## Agent Development Platforms
 
@@ -132,6 +136,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Serving & Scaling
 - [Ray](https://github.com/ray-project/ray) - Distributed computing framework for ML workloads.
 - [BentoML](https://github.com/bentoml/BentoML) - Unified framework for building, shipping, and scaling ML services.
+- [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway that unifies LLM, MCP, and agent access behind one OpenAI-compatible API with failover, semantic caching, and budgets.
 - [Seldon Core](https://github.com/SeldonIO/seldon-core) - ML deployment on Kubernetes.
 - [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) - Serve existing local agents as LAN-callable capabilities without moving their implementation or credentials.
 
