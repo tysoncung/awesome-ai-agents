@@ -1,10 +1,12 @@
-# Awesome AI Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AI Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/tysoncung/awesome-ai-agents?style=social)](https://github.com/tysoncung/awesome-ai-agents)
 
 > A curated list of awesome AI agents, LLM frameworks, autonomous agent systems, and multi-agent orchestration tools for building intelligent applications.
 
+⭐ **Star this repo** to help other developers discover it — and if you raise a PR, a ⭐ is greatly appreciated (it keeps this list active and visible).
+
 AI agents are autonomous systems powered by large language models (LLMs) that can perceive, reason, plan, and act to achieve goals. This list covers frameworks, tools, and resources for building production-ready AI agent systems.
 
-## What's New (January 2026)
+## What's New (December 2026)
 
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
