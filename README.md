@@ -90,6 +90,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical and nutrition Agent Skills (`SKILL.md`), a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools and 37 stateless calculators), 41 free browser-private calculators, and a 15-language health directory (CC BY 4.0, informational/non-diagnostic).
 
 ## Memory & State Management
 
