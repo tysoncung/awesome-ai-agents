@@ -9,6 +9,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ## What's New (December 2026)
 
 - **Added Dec 16:** MiniMax Code, Cloudflare Security Audit Skill, Hindsight, and Bifrost
+- **Added Dec 17:** Sakana Code and Lumo Code
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
 - **MCP (Model Context Protocol)** - Emerging standard for tool integration
@@ -46,10 +47,12 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - AI-powered task management system using OpenAI and vector databases.
 - [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build, AI asks clarifying questions, then builds it.
 - [MetaGPT](https://github.com/geekan/MetaGPT) - Multi-agent framework that assigns different roles to GPTs to form collaborative software entities.
+- [Lumo Code](https://github.com/ProtonLumo/lumo-code) - Proton's open-source, privacy-first coding agent for the terminal with plan/ask modes, MCP support, and per-change review.
 - [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - MiniMax's open-source agentic coding harness with a terminal TUI, headless CI runner, TypeScript/Python SDKs, and an ACP editor server.
 - [Goose](https://github.com/block/goose) - Block/Square's open-source AI agent with extensible toolkit system.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce where a Commander plans goals and coordinates specialist agents through one conversation.
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
+- [Sakana Code](https://github.com/SakanaAI/SakanaCode) - Sakana AI's open-source, extensible coding agent (Rust core, CLI, and plugin SDKs) with swappable control loop, toolset, and WebAssembly middleware.
 
 ### Browser & Computer Use Agents
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent that executes natural-language web and mobile tests with persistent test memory and self-healing flows.
