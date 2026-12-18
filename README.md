@@ -11,6 +11,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - **Added Dec 16:** MiniMax Code, Cloudflare Security Audit Skill, Hindsight, and Bifrost
 - **Added Dec 17:** Sakana Code and Lumo Code
 - **Added Dec 18:** Omega, Game-Anything, and droidpod
+- **Added Dec 19:** Paperclip, nanobot, and Docker Agent
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
 - **MCP (Model Context Protocol)** - Emerging standard for tool integration
@@ -37,6 +38,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful multi-actor applications with LLMs using graph-based workflows.
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
+- [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
@@ -47,6 +49,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Experimental autonomous GPT-4 agent that chains tasks.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - AI-powered task management system using OpenAI and vector databases.
 - [Game-Anything](https://github.com/HKUDS/Game-Anything) - HKUDS's open-source AI agent that plays video games end-to-end and learns by doing (MIT).
+- [nanobot](https://github.com/HKUDS/nanobot) - HKUDS's lightweight self-hosted personal agent with a Python SDK and web/terminal interfaces connected to 15+ chat apps.
 - [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build, AI asks clarifying questions, then builds it.
 - [MetaGPT](https://github.com/geekan/MetaGPT) - Multi-agent framework that assigns different roles to GPTs to form collaborative software entities.
 - [Lumo Code](https://github.com/ProtonLumo/lumo-code) - Proton's open-source, privacy-first coding agent for the terminal with plan/ask modes, MCP support, and per-change review.
@@ -144,6 +147,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Ray](https://github.com/ray-project/ray) - Distributed computing framework for ML workloads.
 - [BentoML](https://github.com/bentoml/BentoML) - Unified framework for building, shipping, and scaling ML services.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway that unifies LLM, MCP, and agent access behind one OpenAI-compatible API with failover, semantic caching, and budgets.
+- [Docker Agent](https://github.com/docker/docker-agent) - Docker Engineering's open-source agent builder and runtime (a docker CLI plugin) with declarative YAML/HCL agents, MCP tools, sub-agents, and multi-agent delegation.
 - [Seldon Core](https://github.com/SeldonIO/seldon-core) - ML deployment on Kubernetes.
 - [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) - Serve existing local agents as LAN-callable capabilities without moving their implementation or credentials.
 
