@@ -12,6 +12,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - **Added Dec 17:** Sakana Code and Lumo Code
 - **Added Dec 18:** Omega, Game-Anything, and droidpod
 - **Added Dec 19:** Paperclip, nanobot, and Docker Agent
+- **Added Dec 20:** AgentTeams, OpenSky, and hexstrike-ai
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
 - **MCP (Model Context Protocol)** - Emerging standard for tool integration
@@ -41,6 +42,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
+- [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Alibaba AgentScope's open-source collaborative multi-agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
 
 ### Autonomous Agents
@@ -63,6 +65,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Browser & Computer Use Agents
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent that executes natural-language web and mobile tests with persistent test memory and self-healing flows.
 - [OpenAI Operator](https://openai.com/index/introducing-operator/) - OpenAI's browser automation agent (research preview).
+- [OpenSky](https://github.com/saadkamal/opensky) - Open-source computer-use desktop agent that drives macOS, Windows, and Linux by voice or text via ChatGPT, Gemini, or offline Ollama.
 - [OpenAgent](https://github.com/the-open-agent/openagent) - Self-hostable personal AI assistant with LLM, RAG, and agent loops; computer-use, browser-use, and coding agents; MCP and multi-model support ([demo](https://demo.openagentai.org)).
 - [Stagehand](https://www.stagehand.dev/) - AI browser automation built on Playwright with act/extract/observe primitives.
 - [browser-use](https://github.com/browser-use/browser-use) - Open-source Python framework for AI web automation.
@@ -111,6 +114,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
+- [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - MCP server that lets AI agents run 150+ cybersecurity tools for automated pentesting and vulnerability discovery.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical and nutrition Agent Skills (`SKILL.md`), a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools and 37 stateless calculators), 41 free browser-private calculators, and a 15-language health directory (CC BY 4.0, informational/non-diagnostic).
 
 ## Memory & State Management
