@@ -55,6 +55,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Lumo Code](https://github.com/ProtonLumo/lumo-code) - Proton's open-source, privacy-first coding agent for the terminal with plan/ask modes, MCP support, and per-change review.
 - [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - MiniMax's open-source agentic coding harness with a terminal TUI, headless CI runner, TypeScript/Python SDKs, and an ACP editor server.
 - [Goose](https://github.com/block/goose) - Block/Square's open-source AI agent with extensible toolkit system.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - Open-source autonomous AI agent for the terminal that plans and executes tasks, with MCP support, a Skills system, and a plugin framework.
 - [Omega](https://github.com/future-agi/omega) - Open-source TypeScript framework for long-running, self-improving autonomous agents and agent teams that plan, collaborate, and self-improve on verified outcomes.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce where a Commander plans goals and coordinates specialist agents through one conversation.
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
