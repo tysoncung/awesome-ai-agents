@@ -13,6 +13,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - **Added Dec 18:** Omega, Game-Anything, and droidpod
 - **Added Dec 19:** Paperclip, nanobot, and Docker Agent
 - **Added Dec 20:** AgentTeams, OpenSky, and hexstrike-ai
+- **Added Dec 21:** Oracle Locus and AgentRun
 - **Claude Opus 4.5** - Anthropic's best model for agents with 80.9% SWE-bench
 - **OpenAI Operator** - Browser automation agent in research preview
 - **MCP (Model Context Protocol)** - Emerging standard for tool integration
@@ -39,6 +40,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful multi-actor applications with LLMs using graph-based workflows.
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
+- [Oracle Locus](https://github.com/oracle/locus) - Oracle's open-source multi-agent reasoning orchestrator SDK: one Agent class, eight composition shapes (pipelines, swarm, handoff, debate, A2A), and an admission gate before every consequential action.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
@@ -141,6 +143,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Botpress](https://github.com/botpress/botpress) - Open-source conversational AI platform.
 
 ### Full-Stack Platforms
+- [AgentRun](https://github.com/Parcha-ai/agentrun) - Open-source agent operating system (YC F26) that adds self-improvement, durable execution, and a control plane on top of your choice of coding-agent harness (Codex, Pi, or OpenCode).
 - [LangSmith](https://www.langchain.com/langsmith) - Platform for debugging, testing, and monitoring LLM applications.
 - [Weights & Biases](https://wandb.ai/) - Developer tools for ML experiment tracking.
 - [MLflow](https://mlflow.org/) - Platform for ML lifecycle management.
