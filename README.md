@@ -130,6 +130,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Hindsight](https://github.com/hindsightai/hindsight) - Agent memory that learns (not just remembers) via temporal, semantic, and entity-graph recall, with 60+ framework integrations.
 - [LangMem](https://github.com/langchain-ai/langmem) - Memory management for LangChain agents.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI agents.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Zep](https://github.com/getzep/zep) - Long-term memory for AI assistants.
 
 ## Agent Development Platforms
