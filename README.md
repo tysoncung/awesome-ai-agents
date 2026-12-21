@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 22:** Freefall, River Pilot, swarms.cpp, and Decepticon
 - **Added Dec 16:** MiniMax Code, Cloudflare Security Audit Skill, Hindsight, and Bifrost
 - **Added Dec 17:** Sakana Code and Lumo Code
 - **Added Dec 18:** Omega, Game-Anything, and droidpod
@@ -42,7 +43,9 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
 - [Oracle Locus](https://github.com/oracle/locus) - Oracle's open-source multi-agent reasoning orchestrator SDK: one Agent class, eight composition shapes (pipelines, swarm, handoff, debate, A2A), and an admission gate before every consequential action.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
+- [River Pilot](https://github.com/riverai-org/river-pilot) - River AI's open-source agent harness for coordinating multiple teams of coding agents on complex projects.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
+- [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Alibaba AgentScope's open-source collaborative multi-agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
@@ -52,6 +55,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Open-source autonomous coding agent (formerly OpenDevin).
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Experimental autonomous GPT-4 agent that chains tasks.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - AI-powered task management system using OpenAI and vector databases.
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team hacking agent for offensive security testing and penetration testing.
 - [Game-Anything](https://github.com/HKUDS/Game-Anything) - HKUDS's open-source AI agent that plays video games end-to-end and learns by doing (MIT).
 - [nanobot](https://github.com/HKUDS/nanobot) - HKUDS's lightweight self-hosted personal agent with a Python SDK and web/terminal interfaces connected to 15+ chat apps.
 - [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build, AI asks clarifying questions, then builds it.
@@ -72,6 +76,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Stagehand](https://www.stagehand.dev/) - AI browser automation built on Playwright with act/extract/observe primitives.
 - [browser-use](https://github.com/browser-use/browser-use) - Open-source Python framework for AI web automation.
 - [droidpod](https://github.com/HyunSeob/droidpod) - Turn a spare Android device into a remote MCP server for your agent — one APK, no PC, no root.
+- [Freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows, and Linux that streams your screen and voice to any model and acts while you talk.
 - [Skyvern](https://www.skyvern.com/) - Computer vision-based browser automation API.
 - [Anthropic Computer Use](https://docs.anthropic.com/en/docs/computer-use) - Claude's native computer use capability for GUI automation.
 
