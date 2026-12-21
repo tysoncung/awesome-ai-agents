@@ -112,6 +112,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Tool Integration
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) - Lets agents prepare a narrated video draft from a brief, save the task ID, and retrieve or request revisions through a metered API.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
