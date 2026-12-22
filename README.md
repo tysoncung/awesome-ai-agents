@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 23:** OpenHack and UseAgent
 - **Added Dec 22:** Freefall, River Pilot, swarms.cpp, and Decepticon
 - **Added Dec 16:** MiniMax Code, Cloudflare Security Audit Skill, Hindsight, and Bifrost
 - **Added Dec 17:** Sakana Code and Lumo Code
@@ -64,6 +65,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - MiniMax's open-source agentic coding harness with a terminal TUI, headless CI runner, TypeScript/Python SDKs, and an ACP editor server.
 - [Goose](https://github.com/block/goose) - Block/Square's open-source AI agent with extensible toolkit system.
 - [Omega](https://github.com/future-agi/omega) - Open-source TypeScript framework for long-running, self-improving autonomous agents and agent teams that plan, collaborate, and self-improve on verified outcomes.
+- [OpenHack](https://github.com/openhackai/OpenHack) - Open-source agentic pentest harness for LLM-driven SAST, security scanning, and CI penetration testing.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce where a Commander plans goals and coordinates specialist agents through one conversation.
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
 - [Sakana Code](https://github.com/SakanaAI/SakanaCode) - Sakana AI's open-source, extensible coding agent (Rust core, CLI, and plugin SDKs) with swappable control loop, toolset, and WebAssembly middleware.
@@ -152,6 +154,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LangSmith](https://www.langchain.com/langsmith) - Platform for debugging, testing, and monitoring LLM applications.
 - [Weights & Biases](https://wandb.ai/) - Developer tools for ML experiment tracking.
 - [MLflow](https://mlflow.org/) - Platform for ML lifecycle management.
+- [UseAgent](https://github.com/useagenthq/useagent) - Open-source Devin alternative that runs Codex, OpenCode, Pi, and other coding agents each in its own self-hostable cloud computer.
 
 ## Production & Deployment
 
