@@ -159,6 +159,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ## Production & Deployment
 
 ### Serving & Scaling
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [Ray](https://github.com/ray-project/ray) - Distributed computing framework for ML workloads.
 - [BentoML](https://github.com/bentoml/BentoML) - Unified framework for building, shipping, and scaling ML services.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway that unifies LLM, MCP, and agent access behind one OpenAI-compatible API with failover, semantic caching, and budgets.
