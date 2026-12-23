@@ -117,6 +117,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents) - Hugging Face toolkit for building agents.
 
 ### Tool Integration
+- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Remote MCP server and REST API with sourced data checks for AI agents: SEC EDGAR company filings, email validation, website DNS/TLS/security-header checks, currency conversion, time zones, recalls and public US government data. Streamable HTTP at https://theaiworldnetwork.com/mcp; pay per call with x402 (USDC on Base) or prepaid card credits.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
