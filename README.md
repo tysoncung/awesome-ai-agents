@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 25:** Spring AI Agent, Agent Studio, and Agent Tokenomics Framework
 - **Added Dec 24:** Mastra, OpenAI Agents SDK, Pydantic AI, Agent-Reach, and tui-test
 - **Added Dec 23:** OpenHack and UseAgent
 - **Added Dec 22:** Freefall, River Pilot, swarms.cpp, and Decepticon
@@ -49,6 +50,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team — every model, every interface, with structured output end to end.
 - [River Pilot](https://github.com/riverai-org/river-pilot) - River AI's open-source agent harness for coordinating multiple teams of coding agents on complex projects.
+- [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - Spring's incubating type-safe agent framework for Java and Kotlin, co-developed with JetBrains, where agents compose nested subagents.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
@@ -173,6 +175,8 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) - Serve existing local agents as LAN-callable capabilities without moving their implementation or credentials.
 
 ### Monitoring & Observability
+- [Agent Studio](https://github.com/a2sys-ai/agent-studio) - Self-hosted Apache 2.0 platform for running agents on benchmarks, tracing every step, and forking failed trials to separate real gains from noise.
+- [Agent Tokenomics Framework](https://github.com/awslabs/agent-tokenomics-framework) - AWS's open-source reference implementation for optimizing, governing, and observing token cost in multi-agent apps on Bedrock AgentCore.
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability & evaluation.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform.
