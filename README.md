@@ -128,6 +128,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [tui-test](https://github.com/microsoft/tui-test) - Microsoft's framework for controlling, recording, and testing CLI/TUI apps that exposes structured terminal state to AI agents.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
+- [Autotouch AI](https://www.autotouch.ai) - AI sales agent and outbound automation platform with account research, HubSpot/Salesforce sync, human-in-the-loop approval before outreach goes out, and an official MCP server.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
 - [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - MCP server that lets AI agents run 150+ cybersecurity tools for automated pentesting and vulnerability discovery.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical and nutrition Agent Skills (`SKILL.md`), a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools and 37 stateless calculators), 41 free browser-private calculators, and a 15-language health directory (CC BY 4.0, informational/non-diagnostic).
