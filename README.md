@@ -147,6 +147,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Hindsight](https://github.com/hindsightai/hindsight) - Agent memory that learns (not just remembers) via temporal, semantic, and entity-graph recall, with 60+ framework integrations.
 - [LangMem](https://github.com/langchain-ai/langmem) - Memory management for LangChain agents.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI agents.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory shared across Claude Code, Codex, Cursor and other Agents, on any computer and in new sessions, over MCP.
 - [Zep](https://github.com/getzep/zep) - Long-term memory for AI assistants.
 
 ## Agent Development Platforms
