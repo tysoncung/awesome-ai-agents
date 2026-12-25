@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 26:** Pi Roam, NVIDIA NOCA, and PaperOrchestra
 - **Added Dec 25:** Spring AI Agent, Agent Studio, and Agent Tokenomics Framework
 - **Added Dec 24:** Mastra, OpenAI Agents SDK, Pydantic AI, Agent-Reach, and tui-test
 - **Added Dec 23:** OpenHack and UseAgent
@@ -48,6 +49,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - OpenAI's lightweight Python framework for multi-agent workflows with handoffs, guardrails, sessions, and tracing.
 - [Oracle Locus](https://github.com/oracle/locus) - Oracle's open-source multi-agent reasoning orchestrator SDK: one Agent class, eight composition shapes (pipelines, swarm, handoff, debate, A2A), and an admission gate before every consequential action.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
+- [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Google Cloud AI Research's multi-agent framework that orchestrates specialized agents to turn research materials into submission-ready LaTeX papers.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team — every model, every interface, with structured output end to end.
 - [River Pilot](https://github.com/riverai-org/river-pilot) - River AI's open-source agent harness for coordinating multiple teams of coding agents on complex projects.
 - [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - Spring's incubating type-safe agent framework for Java and Kotlin, co-developed with JetBrains, where agents compose nested subagents.
@@ -85,6 +87,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [browser-use](https://github.com/browser-use/browser-use) - Open-source Python framework for AI web automation.
 - [droidpod](https://github.com/HyunSeob/droidpod) - Turn a spare Android device into a remote MCP server for your agent — one APK, no PC, no root.
 - [Freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows, and Linux that streams your screen and voice to any model and acts while you talk.
+- [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA's open-source computer-use agent and CLI for running AI agents across desktop, browser, and terminal workflows on isolated machines (Apache 2.0).
 - [Skyvern](https://www.skyvern.com/) - Computer vision-based browser automation API.
 - [Anthropic Computer Use](https://docs.anthropic.com/en/docs/computer-use) - Claude's native computer use capability for GUI automation.
 
@@ -162,6 +165,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LangSmith](https://www.langchain.com/langsmith) - Platform for debugging, testing, and monitoring LLM applications.
 - [Weights & Biases](https://wandb.ai/) - Developer tools for ML experiment tracking.
 - [MLflow](https://mlflow.org/) - Platform for ML lifecycle management.
+- [Pi Roam](https://github.com/earendil-works/pi) - Earendil's open-source agentic operating system (built on the Pi harness) for collaboratively building, sharing, and running AI agents.
 - [UseAgent](https://github.com/useagenthq/useagent) - Open-source Devin alternative that runs Codex, OpenCode, Pi, and other coding agents each in its own self-hostable cloud computer.
 
 ## Production & Deployment
