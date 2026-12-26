@@ -136,6 +136,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
 - [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - MCP server that lets AI agents run 150+ cybersecurity tools for automated pentesting and vulnerability discovery.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical and nutrition Agent Skills (`SKILL.md`), a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools and 37 stateless calculators), 41 free browser-private calculators, and a 15-language health directory (CC BY 4.0, informational/non-diagnostic).
+- [MartLLM](https://martllm.com) - Hosted MCP server and OpenAI-compatible API for generating images, video, music and speech through one key.
 
 ## Memory & State Management
 
