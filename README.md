@@ -126,6 +126,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents) - Hugging Face toolkit for building agents.
 
 ### Tool Integration
+- [Aident Loadout](https://aident.ai/) - Remote MCP server, CLI and Skill that lets Codex, Claude Code, Cursor, ChatGPT and other MCP clients use the apps a user connects once, plus 400+ expert-built Skills; credentials stay in Aident Vault and every action is logged in Audit.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - CLI that gives AI agents read and search access to Twitter/X, Reddit, YouTube, GitHub, Bilibili, and more with zero API fees.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
