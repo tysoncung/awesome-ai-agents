@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 27:** Orca, DeerFlow, Microsoft Agent Framework, and Anthropic Agent Skills
 - **Added Dec 26:** Pi Roam, NVIDIA NOCA, and PaperOrchestra
 - **Added Dec 25:** Spring AI Agent, Agent Studio, and Agent Tokenomics Framework
 - **Added Dec 24:** Mastra, OpenAI Agents SDK, Pydantic AI, Agent-Reach, and tui-test
@@ -43,11 +44,14 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Agent Collaboration
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational systems.
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
+- [DeerFlow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon super-agent harness (built on LangGraph) that orchestrates sub-agents, memory, and sandboxes with progressive skills and MCP tools (MIT).
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful multi-actor applications with LLMs using graph-based workflows.
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
 - [Mastra](https://github.com/mastra-ai/mastra) - Modern TypeScript framework for AI agents and apps with agents, workflows, memory, MCP, and built-in evals and observability.
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft's open-source framework for building, orchestrating, and deploying production-grade AI agents and multi-agent workflows in Python, .NET, and Go (MIT).
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - OpenAI's lightweight Python framework for multi-agent workflows with handoffs, guardrails, sessions, and tracing.
 - [Oracle Locus](https://github.com/oracle/locus) - Oracle's open-source multi-agent reasoning orchestrator SDK: one Agent class, eight composition shapes (pipelines, swarm, handoff, debate, A2A), and an admission gate before every consequential action.
+- [Orca](https://github.com/stablyai/orca) - Run a fleet of coding agents (Codex, Grok, and similar code CLIs) in parallel on your own subscription across desktop, mobile, and remote runtimes.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for managing a team of AI agents with tasks, budgets, approvals, and scheduled routines.
 - [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Google Cloud AI Research's multi-agent framework that orchestrates specialized agents to turn research materials into submission-ready LaTeX papers.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team — every model, every interface, with structured output end to end.
@@ -128,6 +132,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Tool Integration
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - CLI that gives AI agents read and search access to Twitter/X, Reddit, YouTube, GitHub, Bilibili, and more with zero API fees.
+- [Anthropic Agent Skills](https://github.com/anthropics/skills) - Anthropic's official repository for the Agent Skills standard and reference skills agents load dynamically to complete specialized tasks (Apache 2.0).
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
