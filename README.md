@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 28:** Agensh, T3 Code, ARTEMIS, n8n Werk, and Multiplet
 - **Added Dec 27:** Orca, DeerFlow, Microsoft Agent Framework, and Anthropic Agent Skills
 - **Added Dec 26:** Pi Roam, NVIDIA NOCA, and PaperOrchestra
 - **Added Dec 25:** Spring AI Agent, Agent Studio, and Agent Tokenomics Framework
@@ -49,6 +50,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
 - [Mastra](https://github.com/mastra-ai/mastra) - Modern TypeScript framework for AI agents and apps with agents, workflows, memory, MCP, and built-in evals and observability.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft's open-source framework for building, orchestrating, and deploying production-grade AI agents and multi-agent workflows in Python, .NET, and Go (MIT).
+- [Multiplet](https://github.com/approximatelabs/multiplet) - Approximate Labs' open-source framework for running fleets of agents that split work, message each other, and share tools through a /shared directory.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - OpenAI's lightweight Python framework for multi-agent workflows with handoffs, guardrails, sessions, and tracing.
 - [Oracle Locus](https://github.com/oracle/locus) - Oracle's open-source multi-agent reasoning orchestrator SDK: one Agent class, eight composition shapes (pipelines, swarm, handoff, debate, A2A), and an admission gate before every consequential action.
 - [Orca](https://github.com/stablyai/orca) - Run a fleet of coding agents (Codex, Grok, and similar code CLIs) in parallel on your own subscription across desktop, mobile, and remote runtimes.
@@ -59,6 +61,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - Spring's incubating type-safe agent framework for Java and Kotlin, co-developed with JetBrains, where agents compose nested subagents.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
+- [Agensh](https://github.com/microsoft/Agensh) - Microsoft Research's open-source decentralized multi-agent harness (MIT) with no lead agent; scales to 1,024 agents and tops single agents on long coding tasks.
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Alibaba AgentScope's open-source collaborative multi-agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
@@ -84,6 +87,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ### Browser & Computer Use Agents
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent that executes natural-language web and mobile tests with persistent test memory and self-healing flows.
+- [ARTEMIS](https://github.com/google/artemis) - Google's open-source framework (Apache 2.0) that turns natural-language instructions into Android automation with 99%+ AndroidWorld success and MCP tooling for coding assistants.
 - [OpenAI Operator](https://openai.com/index/introducing-operator/) - OpenAI's browser automation agent (research preview).
 - [OpenSky](https://github.com/saadkamal/opensky) - Open-source computer-use desktop agent that drives macOS, Windows, and Linux by voice or text via ChatGPT, Gemini, or offline Ollama.
 - [OpenAgent](https://github.com/the-open-agent/openagent) - Self-hostable personal AI assistant with LLM, RAG, and agent loops; computer-use, browser-use, and coding agents; MCP and multi-model support ([demo](https://demo.openagentai.org)).
@@ -170,7 +174,9 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LangSmith](https://www.langchain.com/langsmith) - Platform for debugging, testing, and monitoring LLM applications.
 - [Weights & Biases](https://wandb.ai/) - Developer tools for ML experiment tracking.
 - [MLflow](https://mlflow.org/) - Platform for ML lifecycle management.
+- [n8n Werk](https://github.com/n8n-io/werk) - n8n's open-source agent workspace (Apache 2.0) with its own SoTA coding harness, worktree-based threads, and autonomous bots for recurring jobs.
 - [Pi Roam](https://github.com/earendil-works/pi) - Earendil's open-source agentic operating system (built on the Pi harness) for collaboratively building, sharing, and running AI agents.
+- [T3 Code](https://github.com/pingdotgg/t3code) - Open-source control plane (MIT) for driving Codex, OpenCode, and other coding agents from one interface across desktop, web, and mobile.
 - [UseAgent](https://github.com/useagenthq/useagent) - Open-source Devin alternative that runs Codex, OpenCode, Pi, and other coding agents each in its own self-hostable cloud computer.
 
 ## Production & Deployment
