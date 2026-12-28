@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (December 2026)
 
+- **Added Dec 29:** Sculta, DeskDive, and reverse-api-engineer
 - **Added Dec 28:** Agensh, T3 Code, ARTEMIS, n8n Werk, and Multiplet
 - **Added Dec 27:** Orca, DeerFlow, Microsoft Agent Framework, and Anthropic Agent Skills
 - **Added Dec 26:** Pi Roam, NVIDIA NOCA, and PaperOrchestra
@@ -93,6 +94,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [OpenAgent](https://github.com/the-open-agent/openagent) - Self-hostable personal AI assistant with LLM, RAG, and agent loops; computer-use, browser-use, and coding agents; MCP and multi-model support ([demo](https://demo.openagentai.org)).
 - [Stagehand](https://www.stagehand.dev/) - AI browser automation built on Playwright with act/extract/observe primitives.
 - [browser-use](https://github.com/browser-use/browser-use) - Open-source Python framework for AI web automation.
+- [DeskDive](https://github.com/lymvista/DeskDive) - Native Rust desktop-control MCP server (single <25 MiB binary) that gives any model or coding agent computer use on Linux, macOS, and Windows with local confirm gates.
 - [droidpod](https://github.com/HyunSeob/droidpod) - Turn a spare Android device into a remote MCP server for your agent — one APK, no PC, no root.
 - [Freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows, and Linux that streams your screen and voice to any model and acts while you talk.
 - [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA's open-source computer-use agent and CLI for running AI agents across desktop, browser, and terminal workflows on isolated machines (Apache 2.0).
@@ -140,6 +142,8 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse-engineers any website into a typed API client for your coding agent (Codex, Cursor, OpenCode, and other code CLIs).
+- [Sculta](https://github.com/wrong-nebula/sculta) - Pure-Rust 3D polyhedral modeling engine and MCP server that lets AI agents do declarative CAD modeling with a tiny footprint versus headless Blender.
 - [tui-test](https://github.com/microsoft/tui-test) - Microsoft's framework for controlling, recording, and testing CLI/TUI apps that exposes structured terminal state to AI agents.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
