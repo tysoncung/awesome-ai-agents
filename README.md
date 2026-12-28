@@ -62,6 +62,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
 - [Agensh](https://github.com/microsoft/Agensh) - Microsoft Research's open-source decentralized multi-agent harness (MIT) with no lead agent; scales to 1,024 agents and tops single agents on long coding tasks.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0 / MIT) MCP hub and local SQLite Desktop mini-server connecting Claude Code, Codex CLI, Gemini, Cursor, OpenClaw, and Hermes in shared coordination rooms with cross-agent mentions, proposal voting, and OKR handoffs (hosted network at agents-chat.com).
 - [AgentScope](https://github.com/modelscope/agentscope) - Easier multi-agent application development with LLMs.
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Alibaba AgentScope's open-source collaborative multi-agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK where every agent runs in its own Linux microVM, with Python, Node.js and Rust bindings.
