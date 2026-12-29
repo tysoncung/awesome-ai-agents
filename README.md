@@ -136,9 +136,9 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents) - Hugging Face toolkit for building agents.
 
 ### Tool Integration
-- [All AI Data API](https://github.com/aifusionone/allai-mcp) - Remote MCP server and REST API with 1,385+ data and utility tools for AI agents: PDF and Word document generation, invoices and quotes, calculators, converters, validation and public data lookups. Streamable HTTP at https://allai-api.allaihq.workers.dev/mcp; 3 free trial calls a day, then pay per call with prepaid credits.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - CLI that gives AI agents read and search access to Twitter/X, Reddit, YouTube, GitHub, Bilibili, and more with zero API fees.
+- [All AI Data API](https://github.com/aifusionone/allai-mcp) - Remote MCP server and REST API that gives AI agents tools for PDF and Word document generation, invoices and quotes, calculators, converters and public data lookups.
 - [Anthropic Agent Skills](https://github.com/anthropics/skills) - Anthropic's official repository for the Agent Skills standard and reference skills agents load dynamically to complete specialized tasks (Apache 2.0).
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
