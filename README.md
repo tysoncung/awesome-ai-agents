@@ -136,7 +136,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents) - Hugging Face toolkit for building agents.
 
 ### Tool Integration
-- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Remote MCP server and REST API with sourced data checks for AI agents: SEC EDGAR company filings, email validation, website DNS/TLS/security-header checks, currency conversion, time zones, recalls and public US government data. Streamable HTTP at https://theaiworldnetwork.com/mcp; pay per call with x402 (USDC on Base) or prepaid card credits.
+- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Remote MCP server and REST API that gives AI agents sourced data checks such as SEC EDGAR filings, email validation, website security checks and currency conversion.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - MIT-licensed local CLI and stdio MCP payment tools for AI agents, with owner-set limits and operation receipts on macOS Apple Silicon.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - CLI that gives AI agents read and search access to Twitter/X, Reddit, YouTube, GitHub, Bilibili, and more with zero API fees.
 - [Anthropic Agent Skills](https://github.com/anthropics/skills) - Anthropic's official repository for the Agent Skills standard and reference skills agents load dynamically to complete specialized tasks (Apache 2.0).
