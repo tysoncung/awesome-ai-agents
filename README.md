@@ -197,6 +197,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Agent Studio](https://github.com/a2sys-ai/agent-studio) - Self-hosted Apache 2.0 platform for running agents on benchmarks, tracing every step, and forking failed trials to separate real gains from noise.
 - [Agent Tokenomics Framework](https://github.com/awslabs/agent-tokenomics-framework) - AWS's open-source reference implementation for optimizing, governing, and observing token cost in multi-agent apps on Bedrock AgentCore.
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Assemble ordered n8n mission manifests and compare the measurements recorded across repeated runs.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability & evaluation.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform.
 - [ax](https://github.com/Necmttn/ax) - Local-first evidence graph for coding-agent sessions, tool calls, skills, and cost.
