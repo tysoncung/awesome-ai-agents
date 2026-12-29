@@ -9,6 +9,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ## What's New (December 2026)
 
 - **Added Dec 29:** Sculta, DeskDive, and reverse-api-engineer
+- **Added Dec 30:** DeepSeek Harness, ARTEX, Skyfall, Pax, and SmolSwarm
 - **Added Dec 28:** Agensh, T3 Code, ARTEMIS, n8n Werk, and Multiplet
 - **Added Dec 27:** Orca, DeerFlow, Microsoft Agent Framework, and Anthropic Agent Skills
 - **Added Dec 26:** Pi Roam, NVIDIA NOCA, and PaperOrchestra
@@ -60,6 +61,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team — every model, every interface, with structured output end to end.
 - [River Pilot](https://github.com/riverai-org/river-pilot) - River AI's open-source agent harness for coordinating multiple teams of coding agents on complex projects.
 - [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - Spring's incubating type-safe agent framework for Java and Kotlin, co-developed with JetBrains, where agents compose nested subagents.
+- [SmolSwarm](https://github.com/huggingface/smol-swarm) - Hugging Face's open recipe for training multi-agent swarms to collaborate via self-distillation, including a self-distilled SmolSwarm-9B teammate model.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
 - [Agensh](https://github.com/microsoft/Agensh) - Microsoft Research's open-source decentralized multi-agent harness (MIT) with no lead agent; scales to 1,024 agents and tops single agents on long coding tasks.
@@ -70,9 +72,11 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ### Autonomous Agents
 - [Devin](https://www.cognition.ai/devin) - Cognition's autonomous AI software engineer, now generally available.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Open-source autonomous coding agent (formerly OpenDevin).
+- [ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted, model-agnostic multi-agent autonomous penetration-testing platform (AGPL-3.0) that plans, runs tools, and records evidence-backed findings.
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Experimental autonomous GPT-4 agent that chains tasks.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - AI-powered task management system using OpenAI and vector databases.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team hacking agent for offensive security testing and penetration testing.
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek's MIT-licensed agent harness built on an everything-is-a-plugin architecture (Cordis), with web UI and Python/TypeScript SDKs.
 - [Game-Anything](https://github.com/HKUDS/Game-Anything) - HKUDS's open-source AI agent that plays video games end-to-end and learns by doing (MIT).
 - [nanobot](https://github.com/HKUDS/nanobot) - HKUDS's lightweight self-hosted personal agent with a Python SDK and web/terminal interfaces connected to 15+ chat apps.
 - [GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build, AI asks clarifying questions, then builds it.
@@ -84,6 +88,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [OpenHack](https://github.com/openhackai/OpenHack) - Open-source agentic pentest harness for LLM-driven SAST, security scanning, and CI penetration testing.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce where a Commander plans goals and coordinates specialist agents through one conversation.
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
+- [Pax](https://github.com/pydantic/pydantic-ai) - Pydantic AI's terminal coding-agent TUI built on the Harness SDK's Coder, where everything including the coding agent itself is a plugin.
 - [Sakana Code](https://github.com/SakanaAI/SakanaCode) - Sakana AI's open-source, extensible coding agent (Rust core, CLI, and plugin SDKs) with swappable control loop, toolset, and WebAssembly middleware.
 
 ### Browser & Computer Use Agents
@@ -98,6 +103,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [droidpod](https://github.com/HyunSeob/droidpod) - Turn a spare Android device into a remote MCP server for your agent — one APK, no PC, no root.
 - [Freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows, and Linux that streams your screen and voice to any model and acts while you talk.
 - [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA's open-source computer-use agent and CLI for running AI agents across desktop, browser, and terminal workflows on isolated machines (Apache 2.0).
+- [Skyfall](https://github.com/PycKamil/skyfall) - Local-first macOS computer-use agent (Swift, Apple Neural Engine) powered by Gemma that reads and acts on the screen without cloud round-trips.
 - [Skyvern](https://www.skyvern.com/) - Computer vision-based browser automation API.
 - [Anthropic Computer Use](https://docs.anthropic.com/en/docs/computer-use) - Claude's native computer use capability for GUI automation.
 
