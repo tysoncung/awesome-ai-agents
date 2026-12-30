@@ -7,6 +7,7 @@
 AI agents are autonomous systems powered by large language models (LLMs) that can perceive, reason, plan, and act to achieve goals. This list covers frameworks, tools, and resources for building production-ready AI agent systems.
 
 ## What's New (December 2026)
+- **Added Dec 31:** eve, Flywheel, Jido, and Strands
 
 - **Added Dec 29:** Sculta, DeskDive, and reverse-api-engineer
 - **Added Dec 30:** DeepSeek Harness, ARTEX, Skyfall, Pax, and SmolSwarm
@@ -48,6 +49,9 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational systems.
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
 - [DeerFlow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon super-agent harness (built on LangGraph) that orchestrates sub-agents, memory, and sandboxes with progressive skills and MCP tools (MIT).
+- [eve](https://github.com/vercel/eve) - Vercel's open-source filesystem-first framework for durable backend agents: author an agent as a directory of files with sandboxed compute, approvals, subagents, schedules, and channels built in.
+- [Flywheel](https://github.com/hindsightai/flywheel) - Hindsight AI's open-source, memory-first operating system that gives a team of agents a business outcome to own, looping goal → plan → work → measure → review on shared Hindsight memory.
+- [Jido](https://github.com/agentjido/jido) - Apache-2.0 Elixir/BEAM framework for building autonomous multi-agent workflows with immutable, pure-functional agents run on an OTP runtime.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build stateful multi-actor applications with LLMs using graph-based workflows.
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Python framework for multi-agent routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.
 - [Mastra](https://github.com/mastra-ai/mastra) - Modern TypeScript framework for AI agents and apps with agents, workflows, memory, MCP, and built-in evals and observability.
@@ -62,6 +66,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [River Pilot](https://github.com/riverai-org/river-pilot) - River AI's open-source agent harness for coordinating multiple teams of coding agents on complex projects.
 - [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - Spring's incubating type-safe agent framework for Java and Kotlin, co-developed with JetBrains, where agents compose nested subagents.
 - [SmolSwarm](https://github.com/huggingface/smol-swarm) - Hugging Face's open recipe for training multi-agent swarms to collaborate via self-distillation, including a self-distilled SmolSwarm-9B teammate model.
+- [Strands](https://github.com/strands-agents/harness-sdk) - Open-source agent SDK (Python, TypeScript, Rust) and preconfigured harness for production agents with lifecycle controls, MCP, multi-agent patterns, memory, and structured output.
 - [Swarm](https://github.com/openai/swarm) - OpenAI's educational framework for exploring lightweight multi-agent orchestration.
 - [swarms.cpp](https://github.com/The-Swarm-Corporation/swarms.cpp) - C++20 implementation of the Swarms multi-agent framework with 20+ model providers and sequential, concurrent, and mixture-of-agents workflows.
 - [Agensh](https://github.com/microsoft/Agensh) - Microsoft Research's open-source decentralized multi-agent harness (MIT) with no lead agent; scales to 1,024 agents and tops single agents on long coding tasks.
