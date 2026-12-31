@@ -47,6 +47,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ### Agent Collaboration
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational systems.
+- [ChatTable](https://github.com/Garyxie-ing/chattable) - Open-source multi-AI group chat roundtable where customizable AI seats discuss, vote, and produce meeting minutes; bilingual (Chinese/English), MIT, self-hostable.
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
 - [DeerFlow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon super-agent harness (built on LangGraph) that orchestrates sub-agents, memory, and sandboxes with progressive skills and MCP tools (MIT).
 - [eve](https://github.com/vercel/eve) - Vercel's open-source filesystem-first framework for durable backend agents: author an agent as a directory of files with sandboxed compute, approvals, subagents, schedules, and channels built in.
