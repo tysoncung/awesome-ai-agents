@@ -8,6 +8,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ## What's New (January 2027)
 - **Added Jan 1:** alma, Headroom, Ponytail, and Serena
+- **Added Jan 2:** speech-to-speech, SkillEvaluator, and Hatchet
 - **Added Dec 31:** eve, Flywheel, Jido, and Strands
 
 - **Added Dec 29:** Sculta, DeskDive, and reverse-api-engineer
@@ -97,6 +98,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Orbi](https://github.com/orbi-build/orbi) - Open-source, self-hosted autonomous coding agent built on Pi: label a GitHub Issue and it writes the code, opens a PR, has an independent review session check it, then merges and tags a release.
 - [Pax](https://github.com/pydantic/pydantic-ai) - Pydantic AI's terminal coding-agent TUI built on the Harness SDK's Coder, where everything including the coding agent itself is a plugin.
 - [Sakana Code](https://github.com/SakanaAI/SakanaCode) - Sakana AI's open-source, extensible coding agent (Rust core, CLI, and plugin SDKs) with swappable control loop, toolset, and WebAssembly middleware.
+- [speech-to-speech](https://github.com/huggingface/speech-to-speech) - Hugging Face's open-source, fully-local voice-agent pipeline (VAD → STT → LLM → TTS) exposed through an OpenAI Realtime-compatible WebSocket API, with no cloud service or API key required.
 
 ### Browser & Computer Use Agents
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent that executes natural-language web and mobile tests with persistent test memory and self-healing flows.
@@ -206,6 +208,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [BentoML](https://github.com/bentoml/BentoML) - Unified framework for building, shipping, and scaling ML services.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway that unifies LLM, MCP, and agent access behind one OpenAI-compatible API with failover, semantic caching, and budgets.
 - [Docker Agent](https://github.com/docker/docker-agent) - Docker Engineering's open-source agent builder and runtime (a docker CLI plugin) with declarative YAML/HCL agents, MCP tools, sub-agents, and multi-agent delegation.
+- [Hatchet](https://github.com/hatchet-dev/hatchet) - MIT-licensed orchestration engine for durable background tasks, AI agents, and workflows with checkpointed durable execution, replay, and Python/TypeScript/Go/Ruby SDKs.
 - [Seldon Core](https://github.com/SeldonIO/seldon-core) - ML deployment on Kubernetes.
 - [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) - Serve existing local agents as LAN-callable capabilities without moving their implementation or credentials.
 
@@ -215,6 +218,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability & evaluation.
 - [Helicone](https://www.helicone.ai/) - Open-source LLM observability platform.
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - NVIDIA's multi-tier framework for evaluating AI agent skills and plugins: static quality and security checks, semantic dedup, and live A/B agent runs that measure a skill's real impact (part of the NVIDIA Verified Skills pipeline).
 - [ax](https://github.com/Necmttn/ax) - Local-first evidence graph for coding-agent sessions, tool calls, skills, and cost.
 
 ## Learning Resources
