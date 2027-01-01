@@ -100,6 +100,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 
 ### Browser & Computer Use Agents
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent that executes natural-language web and mobile tests with persistent test memory and self-healing flows.
+- [aiFetchly](https://github.com/robertzengcn/aiFetchly) - Local-first desktop AI agent for business automation with browser automation, local knowledge, and scheduled tasks.
 - [ARTEMIS](https://github.com/google/artemis) - Google's open-source framework (Apache 2.0) that turns natural-language instructions into Android automation with 99%+ AndroidWorld success and MCP tooling for coding assistants.
 - [OpenAI Operator](https://openai.com/index/introducing-operator/) - OpenAI's browser automation agent (research preview).
 - [OpenSky](https://github.com/saadkamal/opensky) - Open-source computer-use desktop agent that drives macOS, Windows, and Linux by voice or text via ChatGPT, Gemini, or offline Ollama.
