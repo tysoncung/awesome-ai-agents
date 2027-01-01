@@ -6,7 +6,8 @@
 
 AI agents are autonomous systems powered by large language models (LLMs) that can perceive, reason, plan, and act to achieve goals. This list covers frameworks, tools, and resources for building production-ready AI agent systems.
 
-## What's New (December 2026)
+## What's New (January 2027)
+- **Added Jan 1:** alma, Headroom, Ponytail, and Serena
 - **Added Dec 31:** eve, Flywheel, Jido, and Strands
 
 - **Added Dec 29:** Sculta, DeskDive, and reverse-api-engineer
@@ -46,6 +47,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 ## Multi-Agent Frameworks
 
 ### Agent Collaboration
+- [alma](https://github.com/yetone/alma) - Open-source AI agent harness and cross-platform GUI client that surfaces terminal coding agents (Codex, Pi, and others) as chat, with its own multi-provider agent and MCP support.
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational systems.
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Cutting-edge framework for orchestrating role-playing autonomous AI agents.
 - [DeerFlow](https://github.com/bytedance/deer-flow) - ByteDance's open-source long-horizon super-agent harness (built on LangGraph) that orchestrates sub-agents, memory, and sandboxes with progressive skills and MCP tools (MIT).
@@ -152,10 +154,13 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Anthropic Agent Skills](https://github.com/anthropics/skills) - Anthropic's official repository for the Agent Skills standard and reference skills agents load dynamically to complete specialized tasks (Apache 2.0).
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill that turns an agent into a multi-phase security auditor with independently verified, machine-readable findings.
 - [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - Remote MCP server and Agent Skills providing 20 read-only public web data tools across app stores, Shopify, Google Ads Transparency, ATS jobs, YC, and HN.
+- [Headroom](https://github.com/headroomlabs-ai/headroom) - Apache-2.0 context-compression layer for AI agents (library, proxy, and MCP server) that reduces input tokens for tool outputs, logs, and files before they reach the LLM.
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation with AI capabilities and 400+ integrations.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [Ponytail](https://github.com/DietrichGebert/ponytail) - MIT-licensed coding-agent skill that steers agents toward minimal code, cutting lines, cost, and latency with /ponytail-review and /ponytail-audit commands.
 - [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse-engineers any website into a typed API client for your coding agent (Codex, Cursor, OpenCode, and other code CLIs).
 - [Sculta](https://github.com/wrong-nebula/sculta) - Pure-Rust 3D polyhedral modeling engine and MCP server that lets AI agents do declarative CAD modeling with a tiny footprint versus headless Blender.
+- [Serena](https://github.com/oraios/serena) - Free open-source MCP toolkit that gives coding agents IDE-like semantic code retrieval and editing via language servers (LSP).
 - [tui-test](https://github.com/microsoft/tui-test) - Microsoft's framework for controlling, recording, and testing CLI/TUI apps that exposes structured terminal state to AI agents.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
