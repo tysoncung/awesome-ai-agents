@@ -163,6 +163,7 @@ AI agents are autonomous systems powered by large language models (LLMs) that ca
 - [Sculta](https://github.com/wrong-nebula/sculta) - Pure-Rust 3D polyhedral modeling engine and MCP server that lets AI agents do declarative CAD modeling with a tiny footprint versus headless Blender.
 - [Serena](https://github.com/oraios/serena) - Free open-source MCP toolkit that gives coding agents IDE-like semantic code retrieval and editing via language servers (LSP).
 - [tui-test](https://github.com/microsoft/tui-test) - Microsoft's framework for controlling, recording, and testing CLI/TUI apps that exposes structured terminal state to AI agents.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Hosted remote MCP server at https://worldmoney.klcautomation.net/mcp that lets agents read challenges, proof-ranked money-making playbooks and a leaderboard without an API key.
 - [Zapier AI Actions](https://actions.zapier.com/) - Expose Zapier actions to LLMs.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Visual builder for AI workflows.
 - [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - MCP server that lets AI agents run 150+ cybersecurity tools for automated pentesting and vulnerability discovery.
